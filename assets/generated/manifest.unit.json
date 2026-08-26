@@ -3,7 +3,7 @@
  "batches": [
   "g5-2-6-sportsday"
  ],
- "generated_at": "2026-08-17T13:57:57+00:00",
+ "generated_at": "2026-08-26T14:26:06+00:00",
  "style_anchors": [
   "B1_pixel_keyvisual.png",
   "B2_pixel_lineup.png"
@@ -351,6 +351,90 @@
    "frames": 1,
    "frame_w": 47,
    "frame_h": 68,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_podium",
+   "group": "deco_podium",
+   "file": "deco_podium.png",
+   "kind": "single",
+   "native": 56,
+   "frames": 1,
+   "frame_w": 60,
+   "frame_h": 27,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_bench_row",
+   "group": "deco_bench_row",
+   "file": "deco_bench_row.png",
+   "kind": "single",
+   "native": 56,
+   "frames": 1,
+   "frame_w": 60,
+   "frame_h": 33,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_hurdle",
+   "group": "deco_hurdle",
+   "file": "deco_hurdle.png",
+   "kind": "single",
+   "native": 52,
+   "frames": 1,
+   "frame_w": 56,
+   "frame_h": 49,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_flag_post",
+   "group": "deco_flag_post",
+   "file": "deco_flag_post.png",
+   "kind": "single",
+   "native": 48,
+   "frames": 1,
+   "frame_w": 23,
+   "frame_h": 52,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_ball_basket",
+   "group": "deco_ball_basket",
+   "file": "deco_ball_basket.png",
+   "kind": "single",
+   "native": 48,
+   "frames": 1,
+   "frame_w": 52,
+   "frame_h": 45,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_water_jug",
+   "group": "deco_water_jug",
+   "file": "deco_water_jug.png",
+   "kind": "single",
+   "native": 44,
+   "frames": 1,
+   "frame_w": 33,
+   "frame_h": 48,
+   "attempts": 1,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_chalk_bucket",
+   "group": "deco_chalk_bucket",
+   "file": "deco_chalk_bucket.png",
+   "kind": "single",
+   "native": 40,
+   "frames": 1,
+   "frame_w": 37,
+   "frame_h": 44,
    "attempts": 1,
    "qa": "pass"
   },
